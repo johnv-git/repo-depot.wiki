@@ -26,9 +26,9 @@ Heading
  
  Numbered list:
  
-   1. apples
-   2. oranges
-   3. pears
+1.    1. apples
+1.    2. oranges
+1.    3. pears
  
  The rain---not the reign---in
  Spain.
